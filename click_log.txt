@@ -25583,7 +25583,6 @@ Stacktrace:
 #18 0x7ba163eabdeb <unknown>
 #19 0x7ba163f3f4dc <unknown>
 
-[2026-12-07 18:01:12] 未发现按钮或点击失败: Message: 
 Stacktrace:
 #0 0x5dc6c3b1987a <unknown>
 #1 0x5dc6c3304f75 <unknown>
@@ -25653,3 +25652,4 @@ Stacktrace:
 #18 0x7b8b1a0abdeb <unknown>
 #19 0x7b8b1a13f4dc <unknown>
 
+[2026-12-10 02:02:56] 按钮已点击
